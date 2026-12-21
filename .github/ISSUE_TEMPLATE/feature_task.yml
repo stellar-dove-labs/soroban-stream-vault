@@ -1,0 +1,41 @@
+name: Feature / Wave Task
+description: Propose a well-scoped Soroban contract feature, improvement, or Drips Wave sprint task
+title: "[feat]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Context & Goal
+      description: What problem does this solve for Stellar/Soroban builders or users?
+    validations:
+      required: true
+  - type: dropdown
+    id: complexity
+    attributes:
+      label: Estimated Wave Complexity
+      options:
+        - Trivial (100 pts)
+        - Medium (150 pts)
+        - High (200 pts)
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Technical Scope & Implementation Notes
+      description: Affected contracts, modules, storage keys, events, or CLI scripts.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: Clear checklist that must be satisfied before the PR is merged.
+      value: |
+        - [ ] Contract logic implemented using checked arithmetic and explicit error variants
+        - [ ] Appropriate `require_auth()` checks and storage TTL extensions included
+        - [ ] Unit & integration tests cover happy paths and edge cases
+        - [ ] `cargo fmt`, `cargo clippy`, `cargo test`, and `stellar contract build` pass
+    validations:
+      required: true

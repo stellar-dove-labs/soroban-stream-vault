@@ -1,0 +1,28 @@
+name: Bug Report
+description: Report a bug, edge case, or unexpected contract behavior
+title: "[bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: Clearly describe what went wrong and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction Steps / Test Case
+      description: Steps or minimal `cargo test` snippet that reproduces the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ] Regression test added that fails before the fix and passes after
+        - [ ] All existing workspace tests and `stellar contract build` pass
+    validations:
+      required: true
