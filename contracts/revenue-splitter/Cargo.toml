@@ -1,0 +1,17 @@
+[package]
+name = "revenue-splitter"
+description = "Soroban smart contract for O(1) multi-recipient SEP-41 token revenue splitting"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+soroban-sdk = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
