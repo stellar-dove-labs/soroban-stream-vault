@@ -60,13 +60,20 @@ Compiled WASM binaries will be generated at:
 - `target/wasm32v1-none/release/stream_vault.wasm`
 - `target/wasm32v1-none/release/revenue_splitter.wasm`
 
-### Deploy to Stellar Testnet
+### Live Stellar Testnet Deployments
+
+Both contracts are deployed and verified on Stellar Testnet:
+
+| Contract | Testnet Contract ID | WASM Hash | Explorer |
+|---|---|---|---|
+| **`stream-vault`** | `CDAHKYZJN6N62JRA44V3ARI3CUL4236QM2HRHISOFS5QBLRWMHW3WYST` | `4aba48438bd35d9c0459b208b3b523b4e29ef99ebe5c0dfb35ba2b335da11ac6` | [View on Stellar Lab](https://lab.stellar.org/r/testnet/contract/CDAHKYZJN6N62JRA44V3ARI3CUL4236QM2HRHISOFS5QBLRWMHW3WYST) |
+| **`revenue-splitter`** | `CATBD6YESL3R2RS2M35B7O5MHN2BNARR3WU2XNXXJNE2FMVRC25F6ZPZ` | `c71d0be272365c73ed63ff306d970e60bbda780677536696bae70ccf4a8ab27b` | [View on Stellar Lab](https://lab.stellar.org/r/testnet/contract/CATBD6YESL3R2RS2M35B7O5MHN2BNARR3WU2XNXXJNE2FMVRC25F6ZPZ) |
+
+Deploy your own instance to Stellar Testnet:
 ```bash
 chmod +x scripts/deploy_testnet.sh
 ./scripts/deploy_testnet.sh
 ```
-
-*(Live Testnet Contract IDs will be recorded here once deployed.)*
 
 ---
 
