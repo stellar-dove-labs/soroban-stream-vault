@@ -1,8 +1,8 @@
-# Curated 63-Issue Roadmap for Drips Wave (Stellar Wave Program)
+# Engineering Roadmap — `soroban-stream-vault`
 
-This backlog contains **63 distinct, well-scoped engineering issues** for `stellar-dove-labs/soroban-stream-vault` across 9 tracks (20 Trivial / 32 Medium / 11 High).
+This document tracks the multi-milestone engineering roadmap for `stellar-dove-labs/soroban-stream-vault` across 9 tracks (21 Trivial / 32 Medium / 10 High).
 
-> **Maintainer Tip for Drips Wave:** Publish this backlog on GitHub to showcase a real multi-month roadmap, leave all issues **unassigned**, and tag **10–15 non-conflicting issues per monthly Wave sprint** in **Maintainers → Issues** so contributors do not collide on the same files during a 7-day Wave.
+> **Contributing via Stellar Wave:** Open tasks from this roadmap are tracked in the [GitHub Issues](https://github.com/stellar-dove-labs/soroban-stream-vault/issues) tab and scheduled across monthly Drips Wave sprints. Please apply and wait to be assigned before opening a pull request.
 
 ---
 
