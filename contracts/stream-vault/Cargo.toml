@@ -1,0 +1,17 @@
+[package]
+name = "stream-vault"
+description = "Soroban smart contract for programmable SEP-41 token payment streaming and cliff vesting"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+soroban-sdk = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
